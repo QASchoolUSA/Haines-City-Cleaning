@@ -6,19 +6,22 @@ export type Review = {
 
 export const reviews: Review[] = [
   {
-    author: "Maria G.",
+    author: "Elena R.",
     rating: 5,
-    body: "They did an incredible deep clean before our move‑in. Floors and windows looked brand new!",
+    body:
+      "Booked a deep clean before we moved into Covered Bridge. Kitchen and baths looked brand new, and they finished right on the window they quoted.",
   },
   {
-    author: "Trent P.",
+    author: "Marcus W.",
     rating: 5,
-    body: "Reliable weekly office cleaning—our team notices the difference. Highly recommend.",
+    body:
+      "Our downtown Haines City office stays tidy every week. The crew is quiet, consistent, and easy to reschedule around holidays.",
   },
   {
-    author: "Sofia R.",
+    author: "Priya S.",
     rating: 5,
-    body: "Post‑construction dust everywhere—gone in a day. Fast and thorough service.",
+    body:
+      "Post-construction dust after our remodel was everywhere. They cleared it in one day and the floors finally looked finished.",
   },
 ];
 
